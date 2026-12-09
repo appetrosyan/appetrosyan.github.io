@@ -50,6 +50,8 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Install Node.js dependencies
         run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
+      - name: Install Dart Sass
+        run: npm install --global sass@1.109.0
       - name: Cache Restore
         id: cache-restore
         uses: actions/cache/restore@v4
