@@ -8,6 +8,11 @@ defaultcontentlanguage = "en"
 [pagination]
 pagerSize = 20
 
+# Hugo v0.166.0+ denies Org Mode content by default (XSS advisory).
+# Most posts on this site are Org Mode, so opt back in.
+[security]
+allowContent = ['^text/(markdown|org)$']
+
 [markup.highlight]
 style = "github-dark"
 
