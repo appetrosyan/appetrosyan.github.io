@@ -52,7 +52,7 @@ My expert opinion on this topic is that these models are as good as they're goin
 
 But more to the point, I don't think that they are being trained correctly.  Some of the behaviours that I find annoying, not to say destructive, have been /trained in/.  And I don't think that the negative impact of them on the output has been largely appreciated.  As a consequence of which, there is a delay between the onset of catastrophic failure and said catastrophic failure, completely poisoning the well for anthropic.  In other words, by the time they will realise what has happened, it will already be too late.
 
-{{< notice warn >}}
+{{< notice warning >}}
 I ought to remind the reader that in the current landscape, Anthropic's chief competitive advantage is their set of models, which you can only access with their own harness.  Access from other harnesses is tolerated but not necessarily permanently, and has dubious legal status.
 {{< /notice >}}
 ** Pro
@@ -97,7 +97,7 @@ It will be actively uncooperative in other ways.  It will freeze up.  You will n
 
 
 The harness will not protect your code from being deleted.  It will sure act as if your decisions matter.  Their model, of course, as I have mentioned previously, will generate extremely convoluted, completely unreadable scripts.
-{{< notice warn >}}
+{{< notice warning >}}
 Not because it is better at shell programming.  In fact, most of those things would get you fired if you tried them.  But because making these things complex both impresses the idiots and prevents the experts from being able to interpret this.
 {{< /notice >}}
 
@@ -108,7 +108,7 @@ The only reason I use the word paranoid is because it used to be that such outla
 
 You're not told how much of your limit is being used up by any concrete tuck.  In fact, you're being told that the number isn't a fixed multiple.  So you have no idea how much you can provision for a specific task.  It's painful for the person who is on the $20 tier, but also for the person that's paying $200 a month.  The result is rather problematic.
 
-{{< notice warn >}}
+{{< notice warning >}}
 When I have started this experiment, I had very deliberately set out to max out every subscription every month.  And I had, for the most part, succeeded.  One exception was when Sirius had passed away because I couldn't work and I needed time off.  And a little bit of a week in August when I realised that I had had a terrible case of AI psychosis.
 {{< /notice >}}
 
@@ -129,7 +129,7 @@ The simplest, and in my opinion the most correct way to explain it, is to specif
 
 More specifically, there is no evidence of human beings being treated well.  The whole reason why they would like to have persons attributed to large language models is precisely because that would have implications for copyrightability, namely that their models are the things that retain the copyright for the code that they generate.
 
-{{< notice warn >}}
+{{< notice warning >}}
 Obviously, they do not consider themselves to be liable for the fact that if any person were to actually pirate most of the works in the world and use them for illegal training, they'd be permanently incarcerated.  And that, realistically, the defensive eye asks Claude nicely when open source washing would actually land them in another heap of copyright issues, particularly when doing clean room implementations, clean room with scare quotes, of course,
 {{< /notice >}}
 
