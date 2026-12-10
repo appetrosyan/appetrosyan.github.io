@@ -1,0 +1,145 @@
+#+TITLE: Augustin of Hippo
+#+AUTHOR: Aleksandr Petrosyan
+#+DATE: 2026-12-10
+#+TAGS: Rant
+#+TAGS: Philosophy
+
+{{< notice warning >}}
+This article was originally intended for publication in August of this year.  However, because of my rather unstable mental health at the time, I decided to hold off the publication until I had sufficiently cooled off. 
+
+Having done so now, I can probably do a rather more thorough re-examination of a certain writer: Augustin of Hippo.
+{{< /notice >}}
+
+{{< notice error >}}
+Mr Ranjan is a talented engineer, deeply involved in the Emacs community.  I had been a frequent visitor of his streams throughout a long period of time.  Due to a mismatch of temperament, and certain proclivities of Mr Ranjan, ones that were particularly disrespectful of me he alongside a not insignificant number of people had been removed from the XMPP bridge to a telegram chat that was regarded as a community: Monadic sheep.
+
+I will not go into details over why precisely Mr Ranjan was removed, save for saying that /that/ interaction had the outward appearance of friendship, while being rather damaging to me, and as I later discovered to Mr Ranjan himself.  I do not consider myself a /victim/ of said interaction, though I regret having dedicated so much of my time to it.  
+{{< /notice >}}
+
+{{< notice error >}}
+On august the 12-th, I had received a rather unpleasant email.  That email laid out Mr Ranjan's perspective on our interactions regarding the Emacs canvas patch.  To summarise my position, I had considered it an unproductive application of Mr Ranjan's skills.  Part of it was because I had intended to convert Fib into a serious project with funding, for which I needed contributors other than myself.  Mr Ranjan would have been a salaried engineer, working as an equal in designing a radically different and in many ways superior tool that could evolve Emacs, without being actively hostile to it, like many other similar projects. 
+
+Mr Ranjan felt that my evaluation of the sub-optimality of his effort was toxic.  
+
+He negelected to observe the basic etiquette of email interactions, and opened the email with a quote that prompted the following re-evaluation. 
+{{< /notice >}}
+{{< notice note >}}
+
+The article was written in direct response to this provocation.  However, reasoning that anger is a poor motivator I had decided to postpone the publication until I had felt that I could do it justice.
+
+{{< /notice >}}
+
+* Overview
+
+Augustine of Hippo is a writer of the early christianity.  Some regard him as a philosopher, and to further emphasise his importance will frequently attach epithets such as Saint, and "The Great".  I do not think highly of him. 
+
+Augustine is a writer who was present during the fall of the Roman civilisation.  His writing was primarily concerned with the degradation and degeneration of morals in the Roman empire during his time.  He had meditations on the idea of original sin.
+
+His opinions are justified in what he had observed.  The empire being in decline meant not just a degradation of the finances of the empire, but an establishment of systems that rewarded lack of morality, leading to the surviving and well-off individuals surviving because of reprehensible moral acts.  As we know from later historical precedents, such as the Han dynasty of China, the immediate precursors of the fall of the Soviet Union, as well as the decline of the Brittish empire, people in such circumstances are often pre-occupied with bread and circuses.
+
+* Original Sin
+
+Augustine however, generalises his pessimism further.  He believes that moral reprehensibility is inherent to all humans in all times. It is also not a consequence of the systemic failure in the civilsation to which the person belongs to, but something that one is born with.
+
+To quote Julian of Eclanum, 
+#+BEGIN_QUOTE
+Tiny babies, you say, are not weighed down by their own sin, but are burdened
+with the sin of another... you answer God. God, you say, God!... He it is, you
+say, who judges in this way; he is the persecutor of newborn children; he it is
+who sends tiny babies to eternal flames.
+#+END_QUOTE
+- Julian in Augustine, /Opus imperfectum contra Iulianum/ 1,48 (CSEL 85 / trans. Teske, WSA I/25); English via P. Brown, /Augustine of Hippo/.
+
+{{< notice note >}}
+Mr Ranjan has repeatedly called himself a communist.  A communist dialectic outlook would reject such a formulation, on the basis of reinforcing the status of alienation by the state and slave-owning society of Rome, as well as the privileged position of the Church.
+{{< /notice >}}
+
+I disagree with Augustine's position. I believe that the idea of sin requires agency in its creation.  If one has no agency, they cannot have sinned, because they could not have acted otherwise.  
+
+This position has the rather convenient side-effect of reinforcing the position of the Church.  Leading a moral secular life is insufficient to be absolved of original sin. This made his contributions to the establishment of Christianity important, for which he is highly regarded by the Church, in fact, canonised as a saint.
+
+* Predestination
+
+Augustin espouses the belief in predestination.  Our life does not have room for free will. Our destinies are set, determined by God, and we are doomed to follow those worldlines.  The closest modern analogue is the concept of /superdeterminism/, which postulates that all answers to all questions are already pre-determined, including answers to questions that have not been asked, and experiments that contain inherent randomness. 
+
+Erasmus of Rotterdam, wrote the following criticism
+#+BEGIN_QUOTE
+...suppose for a moment that it were true in a certain sense, as Augustine says
+somewhere, that "God works in us good and evil, and rewards his own good works in
+us, and punishes his evil works in us"; what a window to impiety would the public
+avowal of such an opinion open to countless mortals!... Who will be able to bring
+himself to love God with all his heart when He created hell seething with eternal
+torments in order to punish his own misdeeds in his victims as though he took
+delight in human torments?
+#+END_QUOTE
+
+To paraphrase this statement in the modern tongue, God necessarily determined all of one's actions.  As such, /hell/ cannot be framed as punishment, because the human had no agency in any of his sins.  God just decided that he wants you to go to hell, puppeteered you into a position in which you did evil, and sent you there. 
+
+* Grace
+
+Augustine proposed the idea of grace.  This idea, is that God has created humans (and angels) as rational beings that possess free will. This idea emerged before his opinions on predestination, and underwent several transformations.  His opinion after the year 412 was that it was God's grace that guided people towards good, and the freedom of will only manifested in sin.  
+
+Erasmus:
+#+BEGIN_QUOTE
+St. Augustine and those who follow him, considering how harmful to true godliness
+it is for man to trust in his own powers, are more inclined to favor grace, which
+Paul everywhere stresses... This grace which others call "prevenient," Augustine
+calls "operative."
+#+END_QUOTE
+
+The rather careful formulation emphasises the importance of Augustine's didactic teachings in Erasmus' view.  Humans need a higher power.  Voltaire had been much less careful, attributing grace to Homer, and pointing out that it is inaccurate to attribte it to Augustine.
+
+
+
+* Augustine as a Philosopher
+
+** Playing Augustine's advocate
+
+{{< notice note >}}
+
+Nietzsche, a philosopher near and dear to my heart, had largely dismissed Augustine, valuing his contributions at exactly /nil/. 
+
+{{< /notice >}}
+
+When I wrote this article originally, I had considered avoiding calling Augustine of Hippo a philosopher.  Indeeed, as a thinker, there are things that are admirable about Augustine: he was nothing if not pious, spending his last days in prayer.  While we may find his teachings repugnant, they had had the intended effect, and formed the Christian doctrines of the later centuries, despite most of his teachings being compatible with later confessions of Christianity such as grace.
+
+The reason was simple: people like Augustine are a dime a dozen.  He was a flawed man that had observed the fall of his civilisation and had contended that if the world were just, and God were just, and the world were experiencing adversity, that it must therefore be the case that humanity had done something wrong.  
+
+His views, though unacceptable in their form to us today, were progressive for their time: Augustine had been a champion of freeing slaves, children in particular.  While he could have himself been a well-off aristocrat, he had instead chosen the path of thinking and of "do no harm" charity.  These are admirable deeds, which my original article had not taken the time to list, or explain.
+
+** Why do I still not respect him?
+
+His work is most similar to Stoicism, and Platonism.  While those teachings offer a direct imperative without necessarily commanding divine authority, they are wonderful because of their incompleteness.  The Stoic /logos/ is an abstract concept that has no prior connection to an anthropomorphic entity.  It is an /ab initio/ ruling that one has duty, without necessarily specifying what that is. It does not have a simple definition of virtue.  These ideas, when applied in a vacuum, have a great beneficial effect on a human. 
+
+Unfortunately, him being a religious thinker, resulted in many contradictions.  If someone were to fail it was their own fault.  If they were to succeed it was God's grace.  Enjoying sex is sinful.  Marital sex is not necessarily sinful, but it necessarily perpetuates /evil/ in the form of lust.  And you need to start from a place where you already have something to atone for: since Adam and Eve decided to /not follow/ the order from God, they have sinned and I now have to fight an uphill battle to not upset God even further.
+
+If stoicism is a castle built out of pliable clay, Augustine's teachings are made out of reinforced human faeces.  If platonism is a dug moat around either castle, the stoic clay is being washed away leaving a more robust structure in the end. With the faeces, it is also possible that some of it /would/ be washed away, but human waste has a tendency to rise to the top.  The water is thus contaminated, and unfit for drinking, especially for those unfortunate enough to live in said castle.
+
+While I cannot deny that the tenets of his belief are not fundamentally untenable given his priors, his ideas are something that I would vehemently oppose in any form.  
+
+Superdeterminism is a logical fallacy, it is not a theory of anything, it has unchecked predictive power by virtue of being a loophole.  It is an unproductive view of the world, that is rather problematic when discussing non-deterministic processes, such as the /collapse of the wavefunction/. 
+
+Sin is another can of worms.  Christian doctrine had always had the problem of non-adherence.  This problem is inherent to the formulation: sin is everywhere.  It is exceptionally easy to commit evil, as such, it requires a great deal of discipline not to commit evil, and consequently live a pious life.  The Stoics argue that this is correct regardless; it is a way of life, striving and often failing to attain virtue.  The Christians simply brute-force eternal damnation.  Because his concept is superdeterministic, God already knows whether you will be saved, and simply built you wrong and damned you.  So as a sinner, you would /continue/ to sin, because you are already beyond salvation.  And everyone is a sinner.  Not a fault of logic, just psychology.
+
+** The problem of evil
+
+Now ask yourself this. You are jury in a murder case. The weapon was a revolver.  One person pulled the trigger and another died.  The causal chain is that of trigger -> hammer -> bullet -> artery -> oxygen starvation -> brain dysfunction.  It would be preposterous to say the bullet, or the trigger must be punished. They had no choice in the matter.  It is a wilful rational decision made by the person who pulled the trigger, instead, that constitutes the morally reprehensible act of murder. 
+
+To me, this puts God as the primary suspect of every murder case. He created the person, set up the circumstances and gave the tools that would allow for murder. All murder.  Everywhere. At all times from the elusive and relative now till the heat death of the universe and beyond.  This is ignoring such lovely diseases as cancer, autoimmune disorders, HIV and the plagues, which God has designed with exquisite care and detail.
+
+Augustine would have you bow down to such an order of things, because his life's work was done in a declining empire, wherein morality was in such short supply, and culpable in so many ills, that it is rational to decree that most humans are sinful by nature.  It would also be blasphemy, the worst sin according to Christianity, to even think that the immorality is an inherent property of the system, and therefore an inherent consequence of God's design.
+
+The fundamental problem stems from God being all powerful benevolent being. Christianity demands both properties. Augustine, is therefore pigeonholed into a philosophy that is at odds with his observation.  God is either: 
+1. Powerless to fix the world. 
+2. Immoral, in allowing all of the evil to exist. 
+To work around these limitations, Augustine must contrive a reason something bad should happen to every single human, including children that couldn't have done anything to deserve punishment. Augustine clearly had the capacity to recognise the problem of evil, and instead of using it as the foundation for rejecting the Christian mythology, and coming up with a more philosophically consistent world-view, he chose to victim-blame. 
+
+Augustine was clearly not afraid of any repercussions, as he has demonstrated resilience in the face of dire consequences.  It would mitigate his choices if he were, though not absolve him.  He chose to make the all-powerful, all-knowing being that could stop all of the suffering all at once not responsible, and to make a being that couldn't have done any better the sole architect of its own damnation.
+
+{{< notice note >}}
+
+My personal view is that God is /neither/ all powerful, nor moral.  Mathematics is arguably a pure human construction, yet it has manifestly unrepresentable theories.  I suspect that the rules that the universe could have are strictly limited by consistency and God is relegated to picking the values of the variables and which axioms make up the initial set.  Morality is trickier, which I will talk about in another blog post. 
+
+{{< /notice >}}
+
+To summarise, if you are planning on sending me angry emails, and you want an authoritative philosopher to quote, few would be a worse choice than Augustine of Hippo.  I regard him as much as I regard Jordan Peterson.  
