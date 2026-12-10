@@ -51,7 +51,10 @@ jobs:
       - name: Install Node.js dependencies
         run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
       - name: Install Dart Sass
-        run: npm install --global sass@1.109.0
+        run: |
+          wget -q -O ${{ runner.temp }}/dart-sass.tar.gz https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-linux-x64.tar.gz
+          sudo tar -xzf ${{ runner.temp }}/dart-sass.tar.gz -C /opt
+          sudo ln -sf /opt/dart-sass/sass /usr/local/bin/sass
       - name: Cache Restore
         id: cache-restore
         uses: actions/cache/restore@v4
