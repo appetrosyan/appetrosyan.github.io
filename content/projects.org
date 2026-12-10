@@ -9,17 +9,33 @@ period = "2025–present"
 role = "Lead Backend Engineer"
 icon = "fa-solid fa-server"
 logo = "proof.png"
-description = "A subsidiary of Drift."
-url = "https://proof.trade/"
+description = "A trading platform of the future. Mainly formed from Drift alumni"
+url = "https://proof.trade"
 urlLabel = "proof.trade"
 
   [[employers.projects]]
-  name = "Trading Infrastructure"
+  name = "Exchange core"
   tagline = "Low-latency order execution and routing"
   icon = "fa-solid fa-arrow-trend-up"
   description = """
 Building and maintaining the core trading infrastructure, including order routing, execution strategies, and real-time risk management systems. Focused on reliability and performance across multiple venues.
 """
+
+  [[employers.projects]]
+  name = "Bridge"
+  tagline = "The Solana bridge program"
+  icon = "fa-solid fa-bridge"
+  description = """
+  The main exfil avenue for the Proof network, operating primarily in USDC and using the latest and greatest technologies offered by the Solana foundation and Anza.
+  """
+  
+  [[employers.projects]]
+  name = "Troll" 
+  tagline = "The off-chain worker"
+  icon = "fa-solid fa-bridge"
+  description = """
+  The off-chain worker that ferries the transactions for the Proof bridge contracts on Solana, and undisclosed other chains. 
+  """
 
   [[employers.projects]]
   name = "Historical Indexing"
@@ -32,7 +48,7 @@ Designing and operating the historical data indexing system that powers backtest
 [[employers]]
 name = "Monadic Sheep"
 period = "2023–present"
-role = "Founder"
+role = "ex-Founder"
 icon = "fa-solid fa-code"
 logo = "monadic-sheep.png"
 description = "\"Programs must be written for people to read, and only incidentally for machines to execute.\""
