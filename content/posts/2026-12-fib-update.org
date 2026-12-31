@@ -1,0 +1,129 @@
+#+TITLE: End of year update on Fib
+#+DATE: 2026-12-30
+#+AUTHOR: Aleksandr Petrosyan
+#+TAGS: Fib
+#+TAGS: Tooling
+#+TAGS: Emacs
+
+It's been exactly a year since I started working on my own version of Emacs. 
+
+I got it to play videos, I used it as a way of learning vibe-coding, which despite what you might think, is, in fact, a skill.  And I've come to regret the fact that the program is nowhere near usable in its current form.
+
+This is an end-of-year summary of where I'm at, where I'm going, and what's still not there.
+
+* Velocity
+
+The speed at which I can develop Fib has dropped.  Significantly.  Development, is, happening.  It's just slower, more methodical, and much more focused on the areas of the editor that have fallen into neglecct as a consequence of the LLMs. 
+
+Fib's code base is not something I can tell you off the top of my head.  Which is a problem, because I'm the only developer of it.
+
+The reason is that LLMs don't generate human code.  They generate stuff that approximates it and gets the program to compile.  Ordinarily the SI (superlative incompetence) fanatic would argue that this is fine, because "it's only the observable characteristics that matter".  The counter to that, is that maintainability /is/ an observable characteristic.  In fact, the utility of Fib as a project is predicated on maintaining code by hand, being a valid use-case.  It is also meant to be hackable.  It should be easier for you to use the built-in facilities to get what you want, rather than ask malware like Claude to edit it for you. 
+
+This means that I need to slow down.  It also entails that I cannot keep using AI (Accomplice Inhuman) to untangle the mess that is its code base.  And so far, the amount of time that I have that is free from work and other mandatory activities (such as sleep) does not allow me enough time to start untangling the mess.  It's an all-or-nothing process, I need to udnerstand what a module is doing, and what a more human-maintainable module looks like, I then need to implement it.  That last part is probably where some AI (Automatic Intervention) would be useful, fighting fire with a controlled burn and starving the primary ignition of kindling.  But even that requires time that I find in increasingly short supply.
+
+Still I managed to get some things working.
+
+* What changed
+** Profiler and Optimisations
+
+I was running into hitches.  Some terrible-terrible hitches. 
+
+The remedy was to know when they were happening and fix the inefficiencies.   Apparently, I'm still a better performance engineer than Claude Opus and GPT Astra combined. The profiler is a bit ad-hoc, because I needed something quick and dirty, always on, so if you experience a hiccough, it's (relatively) easy to export your experience and view inside the editor. 
+
+This means that the editor is much nicer to use.  It gets some of the quality of ~neovide~ an editor I praised for making manual character-by-character input fun again. 
+
+This also meant that instead of producing idiotic optimisations, like the LLMs would do, I could make sure that your Thinkpad was actually doing less work.  Most of what it was suggesting would have made my 9950x work more to give a better perceived experience.
+
+
+** Chorded keybindings and transients
+
+I ran into the issue of wanting Emacs-style multi-level keybindings badly. Primarily because I have muscle memory to hit =C-x C-s= when I'm done with a burst of typing.  This was not done completely unassisted, but it was a change where I had significant manual coding, and as a consequence one where I spent most of my disposable time.
+
+Because I was doing it manually, I used it as an opportunity to integrate the Emacs built-in: transients into the concept. Except unlike ~tarsius~ whom had to work around the limitations of the keybinding system being set in stone and not subject to amendment, I could do whatever I want.  So transients are actually how most of these keybindings work.  You still have prefix keys, but =C-x p= is now a transient. 
+
+It doesn't look very good, (hence no screenshot), but it is getting there. 
+
+The main problem that I'm dealing with at the moment is that I want the functions to operate differently under Fib than they do under Emacs. That means that many of the Emacs sensibilities need to be re-architected, and transients were one of those areas. 
+
+A transient is a temporary keyboard driven interface.  It needs to have common sensibilities.  That said, the system must also be sufficiently customisable.  I don't know whether the line that I've drawn is the correct line to draw.  The only way to tell, is to use the program.  And that is notably an area where I'm lacking.  I don't use Emacs much these days either, but mostly because I don't use text editors much, and rue and lament what my work had become.
+
+** Search
+
+I've taken an opportunity to improve upon Emacs.
+
+The current search is regex-first, multi-occurrence, and still usable as a navigation tool, but more powerful by default. 
+
+I found that it was useful to do for a number of reasons.
+
+The deciding reason was that implementing a regex-based search was easy, and building a non-regex search that was unoptimised was less work, for a worse feature.  It took me years to learn Emacs Regexes, and only a few days to learn them in Vim. The reason was that Vim's search offers regular expressions by default.  Emacs hides this feature, which I find fascinatingly dumb.  Specifically, because for a seasoned user, there's very little point in hiding the more powerful tool. For newcomer, that tool, owing to poor UX, would in fact be scary.  So instead of hiding the most powerful feature, I'm giving users a better UX, and a gentle introduction.
+
+If you hit =C-s=, you'll get the equivalent of =swiper=. It is regex-based always, but you can toggle the escape sequences in-line, and you can trigger a mode in which hitting a specific key, will default to the escaped variant.
+
+This is a fundamental drift from the way of current Emacs. It is something that I could never push through the Emacs devel, because it would seem rather counter-productive at first.  The user doesn't get a familiar search, doesn't get a familiar search-box, and has no idea how to use the regexes, because they haven't seen them.  But for some reason, instead of making Emacs, the /first exposure/ to regular expressions, we chose rather poorly to segregate the more powerful superset.  
+
+Every reason to prefer the non-regex search has a remediable solution that involves the regex-based search.  In case of users being unfamiliar, we need to offer the most welcoming and useful /version/ of regex-based search. Don't remember how to escape parentheses --- highlight them.  Typing out the escape sequences slowing you down --- add a toggle to insert the escaped symbols.  Use it for navigation, and regex too slow --- optimise.
+
+This implementation, sadly, is mostly LLM-written.  I needed search more than I needed to make progress with a rewrite.
+
+** Init
+
+I'm nearing a point when genuine customisation akin to Emacs is possible. 
+
+You can now compose complex functions from simple ones.  If you're wondering why it took me so long, consider that in Emacs, all I need to do is to call a function in a VM and let /it/ manipulate the buffer.  In Fib, this is not what happens; there's a limited set of short-circuit operations that can be applied directly to the buffer.  They do so asynchronously.  There is also a set of functions that can be applied to the buffer wholesale.  These have to go through a decoupling channel, so that evaluating a Guile function cannot possibly affect the behaviour of the main window.  In fact, one of the known problems is that I can just =exit= the Guile thread and the GUI doesn't know what to do, despite many of the UI elements still functioning normally.
+
+I want something akin to =use-package= in that it groups the configuration related to a specific package in one place.  Reimplementing =use-package= is a mistake, primarily because it doesn't teach you how to program in Elisp.  Take some syntax sugar like ~:bind~. It's neat, and attractive, it looks nice to write.  It's also useless when you want to bind a key from inside your own package.  Same with ~:hook~. To save on repeating the word ~-hook~ you sacrifice the user's understanding that what ~add-hook~ does is look for a thing called ~x-mode-hook~ instead of hooking directly into ~x-mode~.  The user has no idea what either =:init= and =:config= do differently, until they asked ChatGPT, and the moment they feel that the system is not worth learning, they will never learn it, no matter the exposure.  
+
+It must also be said that you cannot evaluate any of the forms in isolation, only the entire form as a whole. Given Fib's limited evaluation functions this is not yet an issue, but it would become one soon enough.  
+
+** M-x
+
+The biggest change is that I came to the concluion that I don't want one to exist.  I've been using Fib only having direct access to Guile, and only being able to evaluate forms.  Frankly, I think that this is a vastly better way to use your editor.  In Emacs, I've re-bound =M-x= to the function bound to =M-:=, which allows you to evaluate arbitrary Emacs lisp. 
+
+Consider every advantage conferred by =M-x=.  
+
+It gives one a way to  fuzzily select a function.  This is only an advantage, because Emacs has a terrible track record with auto-complete frameworks and an excellent track record with interactive execution replacements.  I'd rather the more reusable component were better.  If =company= were good, and worked in the minibuffer, you wouldn't need =helm= necessarily. 
+
+It could theoretically cut out the bother of providing the interactive function its parameters.  In Emacs, that is a great benefit, because the vast majority of functions have a number of optional parameters, and you'd get tired of writing =nil= 50 times per invocation.  You don't want a blanket principle saying that omitted arguments are set to =nil=, because a set containing an empty set is not the same as an empty set.  In Fib, it's an opportunity to improve function calling conventions.  So you always invoke the full function, but you get the benefit of interactive context.  Let's say you highlighted text and want to call =upcase=, the same completion framework that gave you =upcase= can pre-fill the full invocation, including the region and the parameters that you could change. You see the full function invocation every time you call it interactively.  This means that everything that you can do with the command palette, is everything you can do in Guile and offline.
+
+The next step is to create a useful help system that lets you benefit from this knowledge. And it's a work in progress. 
+
+
+** Project system
+
+It's a little less janky, though still not as usable as I'd like it to be.  It is now a transient, meaning that it's also bigger and some of the commands can be invoked via the keyboard.  Not quite there yet, but plausibly getting there when I start streaming the development. 
+
+* Next steps
+
+I want to start streaming the process of rewriting the LLM code. This is a way to get some good ideas, not forget how to program, but most importantly, to resist the temptation of using an LLM to do some of the work.  It might come with the benefit of making the project more broadly known. 
+
+** Flexible UI
+
+One thing that I found lacking in Emacs, was the ability to change the UI using the UI.  The context switch necessary to find out where the menu is created is a bit of a problem. 
+
+And under the Emacs model, because everything lives in Elisp, it has to run by Elisp's rules.  That necessarily means that you need to run the code to set up the UI every time you want to set up the UI, which is every run.  Consequently, something like =yasnippet= can hold up your boot, because it itself needs to iterate over a large number of files.
+
+This is a UX conundrum I want to avoid.  This would entail departing from the Emacs model and allowing imaging of more state than that accessible to Guile. This is a risky move, and I don't know if it would work.  However the potential upside is vast. 
+
+** Emacs parity
+
+I want someone who's used to Emacs to be able to just pick up Fib.  
+
+As I found, the problem is rather tricky.  Because I deliberately want to make the editor break you out of the rut that most Emacs users find themselves in.  There is no =M-x= so how do you make it easy to pick up, without reimplementing the the functionality I consider to be a worse version. 
+
+I also have a very different vertical slice to many people that use Emacs.  Some love the idea of having tabs.  I personally never found them useful.  I like =helm= and don't like =vertico=.  I like the built-in completing read, but know that it would not work for most people.  I want there to be a built-in LSP-client that is optimised for speed, but I understand that much of the reason why people choose Emacs, is precisely because it doesn't have privileged packages.
+
+There's a lot of philosophy that needs to be hashed out.  It is made harder to hash it out, because I am no longer an Emacs user.  So I will target a pragmatic subset: something that I fully expect a new user to pick up, and some conventions inherited from Emacs, but not a 1:1 replication.  Fib could have been called NeoEmacs, but it is not a good identity to have.  Emacs is good on its own, it is a piece of software that can evolve on its own.  As such, by copying many of its design choices, I lose an opportunity to make a better choice where it matters. 
+
+** Visual polish
+
+To put it bluntly, the editor looks acceptable by the 90's standards, but by today's principles, it doesn't generate very usable UIs.  I'm not talking about AI-looking polish.  That is neither polish nor very appealing.  I'm talking about common sense things such as padding, matching the size of the font to the rectangle that it's drawn into. 
+
+I want the right click to be something that you visit every time you need something done.  In Emacs it is often the case that you have few options when visiting an object, and it is not worthwhile to remember the positions of context menus.  I suspect that this is a consequence of how the human brain works.  So in lieu of succumbing to the /common sense/ that had been trained into AI, I want to approach this from the angle of actual research.
+
+This means that the UI will look weird.  Alient perhaps.  And that is rather the point: I don't plan to kill VSCode or Emacs or Vim.  I want to try something new.  I want to try something that you can't find elsewhere, so that in a small minority of people someone would say "like that weird Fib thing?" and point you at this software.
+
+Mass appeal no longer appeals to me, because to have mass appeal one has to erase one's distinctiveness.  Given that I would never be granted the resources necessary to make this mass appeal, (and that I would undoubtedly end up replicating the same design decisions that drove me away from Emacs),  it is perhaps better to find a small niche and live in it.
+
+* Conclusion
+
+There is progress. That progress is more akin to what you might expect from a hobby project a few years ago, but that progress is there and it is focused.  I understand that /this/ amount of progress is disappointing to some.  But as they say anything worth doing is worth doing slowly.
