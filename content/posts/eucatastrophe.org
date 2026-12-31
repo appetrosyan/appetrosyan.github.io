@@ -1,0 +1,125 @@
+#+TITLE: Eucatastrophe
+#+AUTHOR: Aleksandr Petrosyan
+#+DATE: 2026-12-25
+#+TAGS: Personal
+#+TAGS: Philosophy
+#+TAGS: Life
+
+Today, on Christmas day of 2026, I have a conundrum. 
+
+* The world
+
+The world is about to undergo a trasnformation.  One which many would call dystopian.  Up north, in Russia many books come out with entire stories being ripped out.  Of course this should not have come as a surprise, that country had /had/ issues with freedoms, particularly those of expression and sexuality, for reasons which one may understandably chalk up to demographics.  Selective elimination of ideas seems obvious and inevitable in hindsight, yet unthinkable in the moment.  
+
+A number of countries in the western part of the world have adopted, under the pretence of protecting /the children/ legislation that is in preparation of establishing similarly tight controls. The mechanisms by which that control shall be exerted is rather unclear to me, due to the many variables that need to be taken into account, in order to create a watertight system.  But freedom is something that shall be in diminishing supply and for a very long time.  There is a fundamental erasure of privacy.  There was an unspoken understanding that one's private information is available to certain parties, but there, at the time, were no mechanisms for that party to legally use that data.  These mechanisms are now being introduced, and certain provisions for over-extending the welcome of those interventions are put in place as well.
+
+* Censorship
+Much like the creators on platforms such as YouTube, I feel the pressure to self-censor. I do not plan to work with the Russian Federation.  I had a much better opportunity in 2021, and I'm glad I didn't take it.  The west is a different matter: in the short term, being careful about what I say, withholding criticism and self-censorship seem like good tactics.  They can temporarily offset the effects of the kakistocratic fascism.  However, the prospect of what the future society would look like is sufficiently grim, that I don't feel that threatening me with incarceration now, would be any different from their vision of the future.  The reason I would not pollute my thoughts with indictment of those whose ideal can be found in a dystopian novel, is twofold. 
+
+Firstly, I do not would have an effect.  The best audience are the people at the helm.   Sam Altman had a Molotov Cocktail thrown at his abode, and he did not change course, did not adapt, did not feel the need to stop building what according to many (including himself) be the end of humanity.  The man was threatened with being killed in one of the most excruciating ways; that ought to be a life changing event; for most it would be a time to seek god and mend their ways.  Do you see any change?  Doubt that me joining the army of people calling him a technofascist would change his mind.  Perhaps you'd argue that someone on the lower rungs would listen... Do they?  Richard Stallman has a cute habit of including a message for the secret service people who violate his privacy on the regular.  Shall I do that?  Do my words have a better chance of changing their mind, than years of training?  Have they not seen enough of the brutality to make up their own minds?  Snowden didn't read a message from someone on the internet that made him reconsider his life choices, he made up his own mind based on facts.  So what's the point? 
+
+Secondly, I find that the fascination and focus on the negative tends to put people into a suggestable state.  I have compromised on what I think would have been the right thing to do, in order to fix things practically.  I gave up on my dream of becoming a Physicist, and stooped down to the practicalities of being a programmer. I worked the jobs that society compensated the most.  I did this mostly because I expected for things to get worse than they were; that if I had not accumulated sufficiently many assets by the time I needed them, I would not be able to build a family; hell I wouldn't be able to continue subsisting and doing science.  I took up coding, because the negativity got to me. 
+
+* AI takes our jobs
+
+And now, I'm told, programming is dead.  Human programmers are no longer needed.  Great! I hate the Rust code that I write.  Mangione should have killed me: the programs that I write ruin just as many people.  For me, not having to work in Fintech is a benefit, not a drawback. But somehow "AI shall take your job" is a scary story.  And seeing this, I asked myself two questions: why is it scary to others, and should I view it as scary. 
+
+** Why you are scared
+
+There are three assumptions underpinning the negative evaluation of automation. 
+
+The most important one is the historical precedent.  The Dickensian epoch was one of great industrial growth.  There was a veritable treasure trove of goods being produced at hitherto unprecedented rates.  The textile machines displaced weavers, and massive amounts of clothing could be produced.  Yet, that bounty was not shared with the statistically more likely human.  A few factory owners had a thicker purse, but the vast majority of Londoners had neither a place to stay, nor food to eat. 
+
+The reason number one, that we are scared of AI taking our jobs, is because the few pleasures of life that we managed to hold on to had been the result of bargaining with help of our productive capacity.  And now, our productive capacity is no longer important.  We have nothing else to bargain with.  Artists are displaced by diffusion models, programmers with programming models, and mathematicians feel obsolete, because the problems that they could not solve for a few hundred years can now be cracked.  But vitally we know that while the collective economies would have more than enough to provide for everyone, we would rather pour bleach on perfectly good food, than let those that would settle for it --- have it.
+
+There is of course the practical side of the matter. S.I. (standing for superlative idiocy), is not cheap to produce, but the subsidised cost is enough to displace every programmer today.  There is the nasty observation that many "third world" countries, such as mine have such a low cost of living, that paying a Claude subscription would provide you with worse code at a higher price than hiring a local, but that would still mean that the high-end segment of the labour market now has a /maximum wage/. The government is, of course, rather staunchly opposed to serving the people, and instead made sure that something that ought to have been regulated out of existence is not regulated at all. As such, predatory tactics that would establish world-wide AI monopolies seem like complete certainties. 
+
+There is also the unspoken assumption that the AI is inevitable. Why would we give up on this technology?   Indeeed, I have a local model today that can run half-decently on my GPU.  A soft downgrade and on-premises local hosting can still provide many of the same benefits as would be expected from the frontier models, while still pricing out the human programmers. It is not a genie that could be put back into the bottle. Furthermore, there is evidence of progress. The American LLM providers have indeed managed to produce convincing answers to a number of mathematical problems that we have considered to be the toughest to crack. We even gave them pompous names, such as "the millenium problems". 
+
+So the thesis, assembled together is that AI seems to be getting better, good enough so that the human in the loop becomes redundant. We know that this might not make sense short term economic sense, but that it is also irrelevant: you need to price out human programmers for as long as it takes to have people forget how to program, establish a monopoly on means of software production, and eventually recoup any of the losses, as monstrous as they may be.  Furthermore, said future, from prior history, does not at all entail any of us ordinary humans sharing in the bounty.
+
+** Eucatastrophe
+
+This particular title-drop segment warrants an explanation.  For those that are familiar with Tolkien's writings, they know that he was a firm believer in the notion of Eucatastrophe.  In layman's terms, it's the notion that "everything is going to be alright".  It is most famously the guiding principle behind his "the Lord of the Rings".  
+
+{{< notice warning >}}
+
+If you have not read the Lord of the Rings, and have not seen the Peter Jackson movies, it is highly suggested that you do get acquainted. 
+
+I do not believe in spoilers, but if /you/ do, reading the books now is a good idea. 
+
+{{< /notice >}}
+
+The notion is simply that despite the hardship, despite the seeming inevitability of the triumph of evil, the good shall prevail.  It is also a much more refined notion than that portrayed in Hollywood.  Evil leaves a mark.  Sauron's initial interaction with the Numenorians removed their lands from the face of the middle earth.  He himself was unable to take up the /fair/ appearance of /annatar/, the gift bringer. 
+
+The notion fully expects the good to be corruptible.  Frodo was not a chosen one in that he was immune to the ring's effects.  It took longer for the ring to corrupt him, and the books give us a hint that this might be a trait shared with everyone of his kind: Smeagol lived for a long time, and he had quite a bit more evil to begin with.  Bilbo never really became evil, perhaps a tad eccentric, and even then, to a point to which one of the most powerful Maiar needed years to recognise that he had the /one ring/.  Frodo is tempted, and he fails.  It is a scuffle with Smeagol that ends up deciding the fate of the ring. 
+
+The forces of good are almost universally a hair away from defeat.  They lose; lost significantly, and irreversibly.  There are many deaths in the books.  Some heroic, some less so.  There is strife, large-scale famine, and to the point raised by G.R.R. Martin, J.R.R. Tolkien did, in fact, specify the tax policy of Aragorn.  The sea of Nurnen for example is a land that he disposed of in a rather elegant fashion.
+
+The notion of Eucatastrophe is that one should not abandon all hope.  Do not become like Denethor calling the guards to abandon their posts and flee for their lives.  Inevitably not all of them will survive, and fewer still will do so unscathed.  The road ahead is filled with true darkness and will entail a great deal of sacrifice.  But, one must not abandon hope. 
+
+** Why I am not scared
+
+As I said previously, because fear is a coercive tool that already served me a great disservice.  In the beginning of the year, I rejected an almost dream job, because I was told in no uncertain terms, that I'd be expected to slop code[fn:1].  That same yeat, I accepted a position in a company doing the exact same.
+
+*** AI is as good as it's going to get
+
+The AI companies have been very quick to enshittify.  On a routine basis I rub up against OpenAI's cyber security policy.  It prevents me, a paying customer from being able to properly use the AI for a problem that it's supposedly good at. 
+
+In other words, long before I became dependent on AI, OpenAI in particular already gives me reasons to stop using their service. Unlike most prior instances of enshittification that happened at glacial speed, OpenAI is broadly attracting record-breaking amounts of backlash.  I'm willing to bet that if someone were pouring gasoline on Sam Altman, the median human would look for matches.  It took Elon Musk a decade to acquire this level of hatred.  This record-breaking pace, is indicative of public sentiment about AI as a whole. 
+
+For the moment, we are in the honeymoon phase. It is rational/cheaper to get a cloud model than to run a local model.  This is largely due to the fact that the cost of running the cloud model is subsidised.  Subscriptions offer the most "value" for money. To get an experience that would be competitive with a human, requires a subscription that is already comparable to the cost of hiring a human.  The non-subscription cost for what constitutes an improvement to one's productivity and comparable to hiring an expert can easily run into the regions of said experts' salaries, while also offering a worse deal. 
+
+From experience of using LLMs for a year, and comparing an expert to the output of a publicly available model, I can say for certain that the models are not competitive.  They exhibit many of the shortcomings of poor strategic thinking and a fundamental lack of model for what they are operating on.  Make no mistake, chess engines incorporate statistical models and a purely symbolic engine has not won a single engine tournament since Leela.  However, a generalist model, such as ChatGPT when presented with a problem like chess, will get disqualified, and even granted the ability to manifest chess pieces out of thin air, often manages to lose.  I bring chess as an example, because it is evident from the outcome of the game.
+
+In programming, the standards of what is acceptable quality have degraded so significantly, that me saying that /all/ LLMs program /significantly/ worse than a human given the equivalent amount of time, and often produce a counter-productive over-abundance of complexity.  A year ago, when I started using Claude for programming experiments, I said that LLMs are not comparable to senior engineers, they are, however, comparable to people that I have personally fired for unfixable incompetence.  Over the span of a year, models have not become better.  Opus, the one model from the anthropic lineup that had any chance of being mistaken for an intelligent tool has largely degraded in quality, instead focusing on appearing more useful, rather than actually solving problems.  Mythos and Fable were a step sideways.  They demonstrated more chaotic patterns of thinking, resulting in behaviour that seemed more intelligent, while being significantly less useful for programming.  That did, by accident, make them slightly more useful at identifying vulnerabilities, and that is genuinely an area where LLMs are probably the best tool. 
+
+*However*.... the financial strain that the AI companies must endure /in order/ to establish a monopoly is not something that they can sustain for a very long time.  The main issue is that it is exceptionally difficult to maintain productive capacity in the economy if one area of it is given a disproportionate amount of resources.
+
+*** AI is a double-edged sword
+
+Unfortunately, much like computers, AI is capable of working just as well against corporations as it is for them.  Unfortunately, the means of production of AI are rather limited and concentrated in the hands of few unscrupulous individuals.  In my opinion this lack of a release valve is precisely why AI will be policed harder than anything else.  Today, simply taking out one's frustrations on an inanimate object can get your Claude code suspended.  At some point, asking it about things that it deems controversial will be.
+
+The trouble is that this adds inherent value to uncensored models.  Local models that are harder to make track you.  Refusing to allow reverse engineering in the style of ArtCraft is also a problem, not for you, but for the model provider.   To illustrate, consider that there will be a provider of a worse model that will not, due to a smaller market share be on Adobe's payroll, and thus refuse to reverse-engineer the programs. 
+
+But these are all evident limitations.  I have used Claude for a number of tasks, and came to the conclusion that it is also very opinionated.  It parrots narratives that do not hold up.  While most people's go-to example would be something political, my example would be its choice to advocate for USB type C.  This standard /could/ have, were it not an abject disaster of engineering, supplanted the /also/ very problematic USB types A and B, alongside their micro variants.  It has a number of indefensible engineering decisions,  and almost every person working with devices will tell you exactly why it's problematic: much too complex for the common case it was supposed to be useful for, and simultaneously insufficiently different to /guarantee/ a certain protocol.
+
+To illustrate, most USB-A wires (sorry cables, hello Nicholas), are passive in that when plugged into a USB-A outlet, they create a difference of potentials unconditionally.  USB-C, requires the power draw to be negotiated.  Usually, in order to do that, one needs a "pull-up" resistor between two pins.  So most projects for which USB-C would have been a method (mandated by the EU, by the way), to draw power, would avoid USB-C because its complexity is largely unnecessary.  Similarly, its presence can mean speeds supported by the old plugs, which is very convenient for manufacturers, and problematic at conveying capability. 
+
+USB-C is not uncontroversial. Some design aspects are merely sub-optimal, others practically indefensible.  After around an hour of "arguing" with Claude, I came to the conclusion that when presented with overwhelming evidence, this LLM will eventually concede to some points in the argument, and will still attempt to "steel man" the argument being dismantled.  It will stoop to logical pedantry, and will inevitably say "you're right".  Unfortunately, it will eagerly spout whatever propaganda is trained into it. 
+
+This makes being uncensored (or more correctly, having a non-standard bias) a selling point.  And while the temptation is to regulate commercial production, such that abliteration is less possible, it also makes it more necessary.  As such, I believe that a new equilibrium would be established.  We would relinquish the chains of software. 
+
+*** Precedent
+
+There have been instances in the past, where similar accumulation and concentration of wealth resulted in a similar exacerbation of inequality.  The vast majority (excluding ones in recent memory) have resulted in equilibrium being established in the direction that resulted in more freedom.  
+
+Neema Parvini seems to believe that this sort of shift is implausible.  He is correct that it is not plausible /yet/.  To summarise his argument, there are people living in worse conditions, and dictatorial states have no trouble qwelling the uprisings, despite having fewer instruments at their disposal.  My understanding is that the environment in which prior uprisings took place was different.  It was, tautologically an environment conducive to a specific kind of uprising.  And he may very well be correct in that we won't get an uprising. 
+
+Good! 
+
+Because massive-scale unrest is the most damaging thing that someone can think of.  AI taking our job is only a problem if without a job, you are on the streets.  There's a number of ways to skin that particular feeline (no cats were harmed in the writing of this metaphor).  But more to the point, the majority of people seem to be begrudging adopters.
+
+*** Optimism
+
+As a lifetime pessimist, I found the error of my ways too late. 
+
+{{< notice note >}}
+
+To illustrate, if I could give my 10 years younger self, advice (whether or not I'd follow said advice being immaterial), it would be to worry less.  It would also be to try and prove fewer things to fewer people, to be more selective with whom I called friends, and to let things fall apart; sometimes that's the best way out.
+
+{{< /notice >}}
+
+Being a pessimist has the unfair reputation of being the "smart" choice.  It is typically the "smart" characters that assume things are going to misbehave.  And I must admit that I abused it.  Somewhat.
+
+The truth of the matter is, that being a pessimist raises the question of whether one should bother at all.  I could have assumed that I'd be rejected when I first applied to MIT.  It was true.  From then on, the reasonable assumption would have been to aim lower, and perhaps to not bother with education outside my home country.  It is pessimism that prevented me from applying for a PhD, and while on a couple of occasions that same pessimism got me off the hook, had I been optimistic, I'd be doctor by now.
+
+The few times I did achieve something that was worth it, were the few times I took an "irrational" all-in bet.  As such, I do believe that moving forward into the new year and the new world with an open mind is a worthwhile endeavour.
+
+The path ahead will be thorny, but believing that you will have the strength to walk it would mean that you will, if it is possible.  Paralysing pessimism, one that keeps you up at night and leads you down the path of self-destruction is often just as damaging if not more so than the object of worry. 
+
+
+
+* Footnotes
+
+[fn:1]I despise the term vibe-coding.  It is inaccurate.  It gives one the impression that the person doing the "vibe" coding is not programming. Contrary to popular belief, they are, much in the same way people programming in COBOL or APL do.  More importantly it misleads one into believing that the programmer is the one operating intuitively, rather than the LLM. 

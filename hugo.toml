@@ -1,7 +1,6 @@
 baseurl = "https://appetrosyan.github.io"
 title = "Aleksandr Petrosyan"
 theme = "coder"
-languagecode = "en"
 defaultcontentlanguage = "en"
 
 # Build posts dated today or later instead of waiting for their date.
